@@ -1,0 +1,19 @@
+{
+  "name": "StudyHub - Smart Study App",
+  "short_name": "StudyHub",
+  "description": "Customizable study planner with subjects, chapters, topics, notes, progress, timer and exam countdown.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#0b1220",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
